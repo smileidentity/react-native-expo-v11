@@ -117,6 +117,9 @@ class SmileIDExpoModule : Module() {
             }
         }
 
+        // Android resolves si_* string resources from the host app, so nothing needs applying
+        AsyncFunction("applyLocalization") { }
+
         // Views
         View(SmileIDDocumentVerificationView::class) {
             Events("onResult", "onError")

@@ -61,3 +61,7 @@ export function getUnsubmittedJobs(): Promise<[string]> {
 export function cleanup(jobId: string): Promise<void> {
     return SmileIDExpoModule.cleanup(jobId);
 }
+
+export function applyLocalization(): Promise<void> {
+    return SmileIDExpoModule.applyLocalization();
+}

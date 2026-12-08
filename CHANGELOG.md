@@ -1,5 +1,10 @@
 # Release Notes
 
+### Unreleased
+
+### Added
+* Added `applyLocalization()` so iOS apps can show the Smile ID screens with their own translated text from the app's `Localizable.strings`. On Android, translations already come from the app's `si_*` string resources.
+
 ### 11.2.14 - Nov 27, 2026
 
 ### Fixed

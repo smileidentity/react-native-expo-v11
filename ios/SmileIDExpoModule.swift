@@ -90,6 +90,11 @@ public class SmileIDExpoModule: Module {
             }
         }
 
+        // Main queue, because SwiftUI screens read the applied table while rendering
+        AsyncFunction("applyLocalization") {
+            SmileID.apply(SmileIDLocalizableStrings(bundle: Bundle.main, tablename: "Localizable"))
+        }.runOnQueue(.main)
+
         // Document Verification View
         View(SmileIDDocumentVerificationView.self) {
             Events("onResult", "onError")
