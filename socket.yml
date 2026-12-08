@@ -3,7 +3,6 @@ version: 2
 # Only scan when dependency manifests change
 triggerPaths:
   - 'package.json'
-  - 'package-lock.json'
   - 'yarn.lock'
   - 'sample-expo/package.json'
   - 'sample-react-native/package.json'
