@@ -205,6 +205,26 @@ const config = new SmileConfig(
 initialize(true, true, config, 'YOUR_API_KEY');
 ```
 
+### Localization
+
+On iOS, add your translations to your app's `Localizable.strings` files, using the keys listed on the
+[localization page](https://docs.usesmileid.com/integration-options/mobile/theming/localization), then
+call `applyLocalization()` after initializing the SDK. The SDK then reads every string from your
+table, so include all of its keys; a missing key shows as the key itself. Keep each value's format
+specifiers (such as `%@` and `%d`) the same as in the English string.
+
+```typescript
+import { applyLocalization } from '@smile_identity/react-native-expo';
+
+applyLocalization();
+```
+
+On Android, override the `si_*` string resources in `android/app/src/main/res/values/strings.xml`, or in
+`values-<lang>/strings.xml` for each language.
+
+If you use Continuous Native Generation, add the iOS `Localizable.strings` files and the Android
+string resources with a config plugin, so they survive `expo prebuild`.
+
 ## 4. Products
 
 The SDK supports all [Smile ID products](https://docs.usesmileid.com/integration-options/mobile/products) with a simple, 

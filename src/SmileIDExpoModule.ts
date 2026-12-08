@@ -53,6 +53,9 @@ declare class SmileIDExpoModule extends NativeModule<SmileIDExpoModuleEvents> {
    * directory
    */
   cleanup: (jobId: string) => Promise<void>;
+
+  /** Applies the app's `Localizable` strings table on iOS; does nothing on Android. */
+  applyLocalization: () => Promise<void>;
 }
 
 // This call loads the native module object from the JSI.

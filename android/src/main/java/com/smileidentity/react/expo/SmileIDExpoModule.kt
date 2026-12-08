@@ -117,6 +117,8 @@ class SmileIDExpoModule : Module() {
             }
         }
 
+        AsyncFunction("applyLocalization") { }
+
         // Views
         View(SmileIDDocumentVerificationView::class) {
             Events("onResult", "onError")

@@ -90,6 +90,10 @@ public class SmileIDExpoModule: Module {
             }
         }
 
+        AsyncFunction("applyLocalization") {
+            SmileID.apply(SmileIDLocalizableStrings(bundle: Bundle.main, tablename: "Localizable"))
+        }.runOnQueue(.main)
+
         // Document Verification View
         View(SmileIDDocumentVerificationView.self) {
             Events("onResult", "onError")
