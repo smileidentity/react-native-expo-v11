@@ -90,7 +90,7 @@ public class SmileIDExpoModule: Module {
             }
         }
 
-        // Main queue, because SwiftUI screens read the applied table while rendering
+        // SDK screens read the table on the main thread
         AsyncFunction("applyLocalization") {
             SmileID.apply(SmileIDLocalizableStrings(bundle: Bundle.main, tablename: "Localizable"))
         }.runOnQueue(.main)
